@@ -24,6 +24,34 @@ It does not install or update Steam, ETS2, GE-Proton, `pipx` or SDL2. The game i
 - `pipx`, SDL2 and `curl`
 - TruckersMP account
 
+## Packages
+
+Ubuntu / Debian / Mint:
+
+```bash
+sudo apt install pipx libsdl2-2.0-0 curl
+```
+
+Arch:
+
+```bash
+sudo pacman -S --needed python-pipx sdl2-compat curl
+```
+
+Fedora:
+
+```bash
+sudo dnf install pipx SDL2 curl
+```
+
+Void:
+
+```bash
+sudo xbps-install -S python3-pipx SDL2 curl
+```
+
+Steam, ETS2 and GE-Proton are installed separately.
+
 ## truckersmp-cli
 
 The script installs [truckersmp-cli](https://github.com/truckersmp-cli/truckersmp-cli) with `pipx` if it is missing and checks for updates on every start. A version installed from your distro repository is updated by your package manager instead. The TruckersMP mod is checked by `truckersmp-cli` on every start.
