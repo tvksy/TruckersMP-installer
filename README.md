@@ -4,6 +4,19 @@ Starts Euro Truck Simulator 2 multiplayer (TruckersMP) on Linux using `truckersm
 
 This is an unofficial script, not affiliated with TruckersMP.
 
+## What it does
+
+On every start the script:
+
+1. Installs `truckersmp-cli` with `pipx` if it is missing, or checks for a newer version.
+2. Finds the Windows version of ETS2 in your Steam libraries or on mounted drives (`TMP_GAME_DIR` overrides this).
+3. Checks that `truckersmp-cli`, Proton and the game are there. If not, it shows what is missing and waits for Enter.
+4. Copies itself to `~/.local/bin/truckersmp-start`.
+5. Creates a **TruckersMP (ETS2)** shortcut in the application menu and on the desktop, with the TruckersMP logo.
+6. Starts TruckersMP. `truckersmp-cli` checks the mod files and downloads new ones.
+
+It does not install or update Steam, ETS2, GE-Proton, `pipx` or SDL2. The game is updated by Steam.
+
 ## Requirements
 
 - Native Steam (not Flatpak)
@@ -13,7 +26,7 @@ This is an unofficial script, not affiliated with TruckersMP.
 
 ## truckersmp-cli
 
-The script installs [truckersmp-cli](https://github.com/truckersmp-cli/truckersmp-cli) with `pipx` if it is missing and checks for updates on every start. A version installed from your distro repository is updated by your package manager instead.
+The script installs [truckersmp-cli](https://github.com/truckersmp-cli/truckersmp-cli) with `pipx` if it is missing and checks for updates on every start. A version installed from your distro repository is updated by your package manager instead. The TruckersMP mod is checked by `truckersmp-cli` on every start.
 
 GE-Proton and the game are not installed or updated by this script.
 
